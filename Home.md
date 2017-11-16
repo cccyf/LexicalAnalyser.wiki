@@ -160,13 +160,9 @@ string -> "~[symbol]*"
 注：其中symbol表示所有需要转义的字符
 
 七、重要的数据结构
-
-
-
-
-
-
-
+![Token](https://github.com/cccyf/LexicalAnalyser/raw/master/images/Token.png)
+![TokenType](https://github.com/cccyf/LexicalAnalyser/raw/master/images/TokenType.png)
+![Lex](https://github.com/cccyf/LexicalAnalyser/raw/master/images/Lex.png)
 八、实现算法
 
 该实验共有6个类：
